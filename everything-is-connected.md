@@ -13,4 +13,24 @@ Simple networks in homes enable connectivity to the internet. They also enable t
 The internet is the largest network in existence and effectively provides the “electronic skin” that surrounds the planet. In fact, the term internet means a “network of networks”. The internet is literally a collection of interconnected private and public networks. Businesses, small office networks, and home networks connect to the internet.
 ### Personal Area Network (PAN)
 Personal area networks are small networks where connected wireless devices are within personal reach. Connecting your smartphone to your car using Bluetooth is an example of a PAN. Other wireless protocols that can be used in a PAN are Zigbee and Ultra-Wide Band (UWB).
+### Local Area Network (LAN)
+LANs are typically networks in a small or local geographic area, such as a home, small business, or department within a large corporation, as shown in the figure. LANs can connect two or more devices, including computers, printers, and wireless devices. LANs provide access to larger wide area networks (WANs) and the internet.
+### Wide Area Networks (WANs)
+This is a collection of LANs that provides inter-LAN and internet connectivity for businesses and governments.
+### Internet
+Internet is a multi-layer global network system that connects hundreds of millions of computers. The Internet is not owned by any one person or organisation. This large system is comprised of multiple local and global networks serving private, public, business, academic, and government purposes. It allows for the exchange of data worldwide. Some of these include text and multi-media data, email, online chat, VoIP, file transfer and file sharing, e-commerce, and online gaming.
+### Wireless Networks
+Computer networks that use Electromagnetic waves instead of wires in order to carry signals over the various parts of the network. Can be PAN, LAN, or WAN depending on their scope.\
+| Type | Range | Standards |
+| :---: | :---: | :---: |
+| PAN | With reach of a person | Bluetooth, ZigBee, NFC |
+| LAN | Within a building or campus | IEEE 802.11 (WIFI) |
+| MAN | Within a city | IEEE 802.15 (WIMAX) |
+| WAN | Worldwide | Cellular (UMTS, LTE, etc) |
+### The Cloud
+The term **cloud** is used in many different ways. The cloud is not as much a type of network as it is a collection of data centers or groups of connected servers that are used to store and analyse data, provide access to on-line applications, and provide backup services for personal and corporate use. Cloud services are provided by different organisations.
+### The Edge
+The edge refers to boundary between a organisation's network and the internet. It defines the place at which a network administered by one organization connects to a network administered by a different organization. A common example is the point at which a corporate network connects to the internet. An organisation may have more than one network edge depending on its size and the location of its facilities.
+
+
 
