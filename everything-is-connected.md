@@ -30,7 +30,15 @@ Computer networks that use Electromagnetic waves instead of wires in order to ca
 ### The Cloud
 The term **cloud** is used in many different ways. The cloud is not as much a type of network as it is a collection of data centers or groups of connected servers that are used to store and analyse data, provide access to on-line applications, and provide backup services for personal and corporate use. Cloud services are provided by different organisations.
 ### The Edge
-The edge refers to boundary between a organisation's network and the internet. It defines the place at which a network administered by one organization connects to a network administered by a different organization. A common example is the point at which a corporate network connects to the internet. An organisation may have more than one network edge depending on its size and the location of its facilities.
+The edge refers to boundary between a organisation's network and the internet. It defines the place at which a network administered by one organisation connects to a network administered by a different organisation. A common example is the point at which a corporate network connects to the internet. An organisation may have more than one network edge depending on its size and the location of its facilities. Edge computing allows local data to be pre-processed at the edge of the network.
+
+
+
+
+
+
+
+
 
 
 
