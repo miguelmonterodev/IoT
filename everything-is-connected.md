@@ -23,7 +23,7 @@ Internet is a multi-layer global network system that connects hundreds of millio
 Computer networks that use Electromagnetic waves instead of wires in order to carry signals over the various parts of the network. Can be PAN, LAN, or WAN depending on their scope.\
 | Type | Range | Standards |
 | :---: | :---: | :---: |
-| PAN | With reach of a person | Bluetooth, ZigBee, NFC |
+| PAN | Within a reach of a person | Bluetooth, ZigBee, NFC |
 | LAN | Within a building or campus | IEEE 802.11 (WIFI) |
 | MAN | Within a city | IEEE 802.15 (WIMAX) |
 | WAN | Worldwide | Cellular (UMTS, LTE, etc) |
