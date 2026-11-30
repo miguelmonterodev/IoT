@@ -31,6 +31,11 @@ Computer networks that use Electromagnetic waves instead of wires in order to ca
 The term **cloud** is used in many different ways. The cloud is not as much a type of network as it is a collection of data centers or groups of connected servers that are used to store and analyse data, provide access to on-line applications, and provide backup services for personal and corporate use. Cloud services are provided by different organisations.
 ### The Edge
 The edge refers to boundary between a organisation's network and the internet. It defines the place at which a network administered by one organisation connects to a network administered by a different organisation. A common example is the point at which a corporate network connects to the internet. An organisation may have more than one network edge depending on its size and the location of its facilities. Edge computing allows local data to be pre-processed at the edge of the network.
+## The Growth of devices
+Many different organisations are benefitting from the data collected, saved, and analysed from sensors.\
+A sensor needs to be connected to a network so that the gathered data can be stored and shared. This requires either a wired Ethernet connection or a wireless connection to a controller. While wireless Ethernet may be used, low power alternatives such as Bluetooth LE, Zigbee, or LoRa are more practicable. Controllers are responsible for collecting data from sensors and providing network or internet connectivity. Controllers may have the ability to make immediate decisions, or they may send data to a more powerful computer for analysis. This more powerful computer might be in the same LAN as the controller or might only be accessible through an internet connection. Sensors often work together with a device called an actuator. Actuators take electrical input and transform the input into physical action. As an example, if a sensor detects excess heat in a room, the sensor sends the temperature reading to the microcontroller. The microcontroller can send the data to an actuator which would then turn on the air conditioner.\
+**SENSOR** | **CONTROLLER** | **ACTUATOR** \
+
 
 
 
