@@ -1,3 +1,5 @@
 # IoT
-Billions of devices connect to the network every day. IoT is digitally transforming the world and opening up exciting new jobs.
-## [Everything is connected](https://github.com/miguelmonterodev/IoT/blob/main/everything-is-connected.md)
+Billions of devices connect to the network every day. IoT is digitally transforming the world and opening up exciting new jobs. \
+\
+*Cisco Academy Notes* 
+## [Module 1. Everything is connected](https://github.com/miguelmonterodev/IoT/blob/main/everything-is-connected.md)
