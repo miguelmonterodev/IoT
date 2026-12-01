@@ -39,6 +39,13 @@ while value < 10:
     print("Value is still less than 10")
     value = value + 1
 ```
+## Blockly
+Cisco Packet Tracer has incorporated Blockly as one of the programming languages available in its IoT functionality. 
+## Prototyping 
+Arduino is an open-source physical computing platform based on a simple microcontroller board, and a development environment for writing software for the board. You can develop interactive objects that take input from a variety of switches or sensors to control lights, motors, and other physical objects. Go to [Arduino](https://arduino.cc).\
+The Raspberry Pi is a low cost, credit-card-sized computer that plugs into a computer monitor or TV. You operate it using a standard keyboard and mouse. It is capable of doing everything a computer can do, from browsing the internet and playing high-definition video, to making spreadsheets, word-processing, and playing games. Go to [Raspberry Pi](https://www.raspberrypi.org).\
+The Beaglebone is very similar to the Raspberry Pi in size, power requirements, and application. The Beaglebone has more processing power than the Raspberry Pi; therefore, it is a better choice for applications with higher processing requirements. Go to [Beaglebone](https://beagleboard.org).\
+Finally, Adafruit is a fantastic resource for your IoT projects. They offer a wide variety of electronics components and kits. In addition, the Adafruit website includes many guides on electronic project development that are relevant to students learning about the IoT.
 
 else:
     print("{0} is not a leap year".format(year))
