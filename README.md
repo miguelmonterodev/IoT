@@ -4,3 +4,4 @@ Billions of devices connect to the network every day. IoT is digitally transform
 *Cisco Academy Notes* 
 ## [Module 1. Everything is connected](https://github.com/miguelmonterodev/IoT/blob/main/everything-is-connected.md)
 ## [Module 2. Everything becomes programmable](https://github.com/miguelmonterodev/IoT/blob/main/everything-becomes-programmable.md)
+## [Module 3. Everything Generates Data](https://github.com/miguelmonterodev/IoT/blob/main/everything-generates-data.md)
