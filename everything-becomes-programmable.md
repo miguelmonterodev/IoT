@@ -14,6 +14,9 @@ if (year % 4) == 0:
             print("{0} is not a leap year".format(year))
     else:
         print("{0} is a leap year".format(year))
+
+else:
+    print("{0} is not a leap year".format(year))
 ```
 Programming languages utilize variables as dynamic buckets to hold phrases, numbers, or other important information that can be used in coding. Instead of repeating specific values in numerous places throughout the code, a variable can be used. Variables can hold the result of a calculation, the result of a database query, or some other value. This means that the same code will function using different pieces of data without having to be rewritten.\
 A variable can also represent a memory location. The expression “a = 10” represents that the value 10 is stored in some location of the computer memory, which is referred to as ‘a’. Variables can be classified into two categories:
@@ -47,5 +50,6 @@ The Raspberry Pi is a low cost, credit-card-sized computer that plugs into a com
 The Beaglebone is very similar to the Raspberry Pi in size, power requirements, and application. The Beaglebone has more processing power than the Raspberry Pi; therefore, it is a better choice for applications with higher processing requirements. Go to [Beaglebone](https://beagleboard.org).\
 Finally, Adafruit is a fantastic resource for your IoT projects. They offer a wide variety of electronics components and kits. In addition, the Adafruit website includes many guides on electronic project development that are relevant to students learning about the IoT.
 
-else:
-    print("{0} is not a leap year".format(year))
+
+
+
