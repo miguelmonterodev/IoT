@@ -40,7 +40,9 @@ Security policies, procedures, and standards must be followed in the design of a
 - Educate users
 - Encrypt Data 
 
+Today’s data centers store vast quantities of sensitive, business-critical information; therefore, physical security is an operational priority. Physical security not only protects access to the premises, but also protects people and equipment.
 
+IoT devices are developed with the necessary network connectivity capabilities but often do not implement strong network security. Network security is a critical factor when deploying IoT devices. Methods must be taken to ensure the authenticity, integrity, and security of the data, the path from the sensor to the collector, and the connectivity to the device.
 
 
 
