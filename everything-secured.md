@@ -21,6 +21,18 @@ Cybercriminals penetrated Equifax (EFX), one of the largest credit bureaus, in J
 
 Uber, a ride share company based in San Francisco, CA, disclosed late in 2016 that hackers had stolen 57 million driver and rider accounts and that the company had kept the data breach secret for more than a year after paying a $100,000 ransom. The breach cost Uber in both reputation and money.
 
+## Protecting
+
+Security policies, procedures, and standards must be followed in the design of all aspects of the entire network. This should include the cables, data in transit, stored data, networking devices, and end devices.
+
+| **Security Best Practices** |
+| :---: | :---: | :---: |
+| Perform risk assessment | Create a security policy | Physical security measures |
+| Human resources security measures | Perform and test backups  Maintain security patches and updates |
+| Employ access control | Regularly test incident response | Network monitoring, analysis, and management |
+| Implement network security devices | Use Enterprise level antimalware and antivirus software | Educate users |
+| Encrypt Data | 
+
 
 
 
