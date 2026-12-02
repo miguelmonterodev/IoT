@@ -25,13 +25,22 @@ Uber, a ride share company based in San Francisco, CA, disclosed late in 2016 th
 
 Security policies, procedures, and standards must be followed in the design of all aspects of the entire network. This should include the cables, data in transit, stored data, networking devices, and end devices.
 
-| **Security Best Practices** |
-| :---: | :---: | :---: |
-| Perform risk assessment | Create a security policy | Physical security measures |
-| Human resources security measures | Perform and test backups  Maintain security patches and updates |
-| Employ access control | Regularly test incident response | Network monitoring, analysis, and management |
-| Implement network security devices | Use Enterprise level antimalware and antivirus software | Educate users |
-| Encrypt Data | 
+**Security Best Practices**
+- Perform risk assessment
+- Create a security policy
+- Physical security measures
+- Human resources security measures
+- Perform and test backups
+- Maintain security patches and updates
+- Employ access control
+- Regularly test incident response
+- Network monitoring, analysis, and management
+- Implement network security devices
+- Use Enterprise level antimalware and antivirus software
+- Educate users
+- Encrypt Data 
+
+
 
 
 
